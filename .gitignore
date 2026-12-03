@@ -1,0 +1,23 @@
+# Binaries for programs and plugs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test with "go test -c"
+*.test
+
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+
+go.work
+go.work.sum
+
+.env
+
+# .idea/
+# .vscode/
